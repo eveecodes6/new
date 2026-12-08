@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 20px;
+      background-color: #f2f2f2;
+    }
+
+    h1 {
+      text-align: center;
+    }
+
+   
+    .static-box {
+      position: static;
+      background-color: lightblue;
+      padding: 15px;
+      margin-bottom: 15px;
+    }
+
+  
+    .relative-box {
+      position: relative;
+      top: 10px;
+      left: 20px;
+      background-color: lightgreen;
+      padding: 15px;
+      margin-bottom: 25px;
+    }
+
+    
+    .parent {
+      position: relative;
+      height: 120px;
+      background-color: white;
+      border: 2px solid black;
+      margin-bottom: 20px;
+    }
+
+   
+    .absolute-box {
+      position: absolute;
+      top: 40px;
+      right: 30px;
+      background-color: orange;
+      padding: 15px;
+    }
+
+    
+    .fixed-box {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      background-color: red;
+      color: white;
+      padding: 15px;
+      z-index: 10;
+    }
+
+    
+
+    .sticky-box {
+      position: sticky;
+      top: 0;
+      background-color: yellow;
+      padding: 25px;
+      z-index: 5;
+    }
+
+    .content {
+      height: 700px;
+      padding: 15px;
+      background-color: white;
+    }
+
+
+    .box1{
+        position: absolute;
+        top:50px;
+        left: 50px;
+        width: 150px;
+        height: 150px;
+        background-color: blueviolet;
+        z-index: 2;
+
+    }
+  </style>
+</head>
+
+<body>
+
+  <h1>CSS Positioning Techniques</h1>
+
+  <h2>1. Static Position</h2>
+  <div class="static-box">
+    I am Static. I appear in the normal document flow.
+  </div>
+
+  <h2>2. Relative Position</h2>
+  <div class="relative-box">
+    I am Relative. I moved 10px down and 20px right.
+  </div>
+
+  <h2>3. Absolute Position</h2>
+  <div class="parent">
+    Parent Container
+    <div class="absolute-box">
+      I am Absolute
+    </div>
+  </div>
+
+  <h2>4. Sticky Position</h2>
+  <div class="sticky-box">
+    I am Sticky. Scroll down to see my behavior.
+  </div>
+
+  <div class="content">
+    <h2>Scroll Down</h2>
+    <p>
+      This content creates enough scrolling space
+      to demonstrate sticky and fixed positioning.
+    </p>
+    <p>Keep scrolling to observe both elements.</p>
+  </div>
+
+  <div class="fixed-box">
+    I am Fixed
+  </div>
+
+</body>
+</html>

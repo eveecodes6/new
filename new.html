@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <style>
+        .box11{
+            position: absolute;
+            top:50px;
+            left: 50px;
+            width: 150px;
+            height: 150px;
+            background-color: blueviolet;
+            z-index: 2;
+
+        }
+
+        .box22{
+            position: absolute;
+            top:80px;
+            left: 80px;
+            width: 150px;
+            height: 150px;
+            background-color: rgb(108, 182, 222);
+            z-index: 1;
+
+        }
+    </style>
+    <div>
+        <p class="box1">hello</p>
+        <p class="box2">byeeeeeee</p>
+    </div>
+
+
+    <style>
+        .container{
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr;
+            background-color: rgb(185, 211, 68);
+            padding: 10px;
+            justify-content: end;
+            gap:30px
+            flex-direction column;
+            margin: 20px;
+
+        }
+        .box{
+            background-color: rgb(39, 197, 163);
+            color: rgb(255, 170, 127);
+            justify-content: stretch;
+            padding: 30px;
+            text-align: center;
+            margin: 10px;
+        }
+    
+
+    </style>
+
+<body>
+    <h2>css grid</h2>
+<div class="container">hieee</div>
+<div class="box">box1</div>
+<div class="box">box2</div>
+<div class="box">box3</div>
+<div class="box">box4</div>
+<div class="box">box5</div>
+<div class="box">box6</div>
+
+
+</body>
+</html>
